@@ -158,6 +158,17 @@
                                 </v-col>
                             </v-row>
                             <v-row v-if="pdf">
+                                <v-col cols="12" class="pb-0">
+                                    <v-btn
+                                        class="text-white bg-orange font-weight-bold rounded-xl"
+                                        size="large"
+                                        variant="flat"
+                                        prepend-icon="mdi-file-remove"
+                                        @click="clearPdf()"
+                                    >
+                                        Limpar Relatório
+                                    </v-btn>
+                                </v-col>
                                 <v-col>
                                     <embed v-if="!mobile" :src="pdf" type="application/pdf" width="90%" height="900px" />
                                     <ViewerPDF 
@@ -186,15 +197,6 @@
                                     v-if="!props.withOutFilter"
                                 >
                                     Limpar
-                                </v-btn>
-                                <v-btn
-                                    class="text-white bg-orange font-weight-bold rounded-xl mr-3 mb-2"
-                                    size="large"
-                                    variant="flat"
-                                    @click="clearPdf()"
-                                    v-if="pdf"
-                                >
-                                    Limpar Relatório
                                 </v-btn>
                                 <v-btn
                                     class="bg-success text-primary font-weight-bold rounded-xl mb-2"
