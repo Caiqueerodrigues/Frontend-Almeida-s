@@ -188,6 +188,15 @@
                                     Limpar
                                 </v-btn>
                                 <v-btn
+                                    class="text-white bg-orange font-weight-bold rounded-xl mr-3 mb-2"
+                                    size="large"
+                                    variant="flat"
+                                    @click="clearPdf()"
+                                    v-if="pdf"
+                                >
+                                    Limpar Relatório
+                                </v-btn>
+                                <v-btn
                                     class="bg-success text-primary font-weight-bold rounded-xl mb-2"
                                     size="large"
                                     variant="outlined"
@@ -346,6 +355,10 @@
         // link.target = '_blank';
         // link.click();
     };
+
+    const clearPdf = () => {
+        pdf.value = false;
+    }
 
     const clearFilters= () => {
         pdf.value = false;
